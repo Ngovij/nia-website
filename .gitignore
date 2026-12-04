@@ -3,3 +3,6 @@
 !/CNAME
 !/.nojekyll
 !/.gitignore
+!/robots.txt
+!/sitemap.xml
+!/og.png
